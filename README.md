@@ -1,16 +1,19 @@
-## Hi there 👋
+## Mukarram Haroon, SEO and AI search consultant
 
-<!--
-**mukarram360/mukarram360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I help B2B, healthcare, medtech and SaaS companies get found in Google and in AI search (ChatGPT, Perplexity, Google AI Overviews and AI Mode).
 
-Here are some ideas to get you started:
+Website: https://ordinary-freelancer.com/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Free AI visibility checker: https://ordinary-freelancer.com/ai-visibility-checker/
+
+### What I do
+
+SEO audits and technical SEO
+
+AI search visibility (GEO and AEO)
+
+Content and technical writing: knowledge bases, help centers, B2B articles
+
+Websites and tools built with AI agents, such as https://ridingnexus.com/
+
+Freelancing since 2020 with 100+ clients and a 100% Job Success Score on Upwork.
